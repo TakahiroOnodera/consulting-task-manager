@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796049202648",
+    "project_id": "consulting-task-manager-2026",
+    "storage_bucket": "consulting-task-manager-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796049202648:android:e69864fc7afff41830a6ad",
+        "android_client_info": {
+          "package_name": "com.takah.consulting_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBE_GiQNgwemGW_cX2YSXt6VAUiYT4dQZE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

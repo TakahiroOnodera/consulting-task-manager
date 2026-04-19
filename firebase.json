@@ -1,0 +1,41 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "consulting-task-manager-2026",
+          "appId": "1:796049202648:android:e69864fc7afff41830a6ad",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "consulting-task-manager-2026",
+          "configurations": {
+            "android": "1:796049202648:android:e69864fc7afff41830a6ad",
+            "ios": "1:796049202648:ios:3856b0189398e34a30a6ad",
+            "web": "1:796049202648:web:8c7ded54bc9b448430a6ad"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "disallowLegacyRuntimeConfig": true,
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run lint",
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ]
+}
